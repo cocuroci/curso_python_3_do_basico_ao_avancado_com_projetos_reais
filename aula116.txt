@@ -1,0 +1,4 @@
+Escrevendo no arquivo
+Linha 2
+Mais de uma linha
+Vamos escrever
